@@ -1,0 +1,15 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<h2>Категории</h2>
+<hr>
+<ul class="list-group">
+    {% for category in categories %}
+        <li class="list-group-item">
+            {{ category.name }}
+        </li>
+    {% empty %}
+        <li class="list-group-item">Категорий пока нет.</li>
+    {% endfor %}
+</ul>
+{% endblock %}
